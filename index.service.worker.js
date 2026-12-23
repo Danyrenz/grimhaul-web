@@ -4,7 +4,7 @@
 // Incrementing CACHE_VERSION will kick off the install event and force
 // previously cached resources to be updated from the network.
 /** @type {string} */
-const CACHE_VERSION = '1797988750|2833702';
+const CACHE_VERSION = '1798022007|4163061';
 /** @type {string} */
 const CACHE_PREFIX = 'Grimhaul-sw-cache-';
 const CACHE_NAME = CACHE_PREFIX + CACHE_VERSION;
